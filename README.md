@@ -5,7 +5,7 @@ Lê os links de `links.txt` (um por linha), baixa cada vídeo com o yt-dlp, envi
 ## Limites
 
 - Use apenas com conteúdo que você tem permissão para baixar.
-- Não use em plataformas cujos termos vetam download automatizado (o Coursera é uma delas).
+- Não use em plataformas cujos termos vetam download automatizado.
 - Não funciona com vídeos protegidos por DRM.
 
 ## Preparação (Windows)
