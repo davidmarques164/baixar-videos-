@@ -1,0 +1,1 @@
+javascript:(()=>{const v=document.querySelector('video[aria-label]');if(!v){alert('Video nao encontrado');return}const s=v.currentSrc||v.querySelector('source').src;const t=s+'\t'+v.getAttribute('aria-label').replace(/^V.deo:\s*/i,'');navigator.clipboard.writeText(t).catch(()=>prompt('Copie com Ctrl+C',t))})()
