@@ -1,0 +1,6 @@
+links.txt
+concluidos.txt
+temp/
+rclone.conf
+cookies*.txt
+__pycache__/
